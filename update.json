@@ -1,6 +1,5 @@
 {
-  "version": "1.2",
-  "apkUrl": "https://github.com/Jagdishvip/ONLINELOADER/releases/download/1.1/GODL-update-release.apk",
-  "size": 4400352,
-  "changelog": "- Fixed FloatLogo crash\n- Faster OBB install\n- New in-app update"
+  "currentVersion": "1.3",
+  "oldVersion": "1.0",
+  "apkUrl": "https://github.com/Jagdishvip/ONLINELOADER/releases/download/1.1/GODL-update-release.apk"
 }
