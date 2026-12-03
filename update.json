@@ -1,6 +1,6 @@
 {
   "currentVersion": "1.4.0-beta",
   "oldVersion": "1.0-beta",
-  "apkUrl": "https://github.com/Jagdishvip/ONLINELOADER/releases/download/1.4.0-beta/GODL-update-release.apk",
-  "changelog": "• Fixed ESP visibility check, grenade alerts, bot/team filter & fixed health bars.\n• Added UI Design & Colors gallery + instant no-restart Dark/Light switching.\n• Centralized all UI animations in Animations.java for smoother performance."
+  "apkUrl": "https://github.com/Jagdishvip/ONLINELOADER/releases/download/JOIN/com.godl.abhi-debug-20261201124554.apk",
+  "changelog": "• Fixed ESP visibility check, grenade alerts, bot/team filter & fixed health bars.\n• Added UI Design & Colors gallery + instant no-restart Dark/Light switching.\n• Centralized all UI animations for smoother performance."
 }
