@@ -1,6 +1,6 @@
 {
-  "currentVersion": "1.8.1-beta",
+  "currentVersion": "1.8.2-beta",
   "oldVersion": "1.0-beta",
-  "apkUrl": "https://github.com/Jagdishvip/ONLINELOADER/releases/download/JOIN/com.godl.abhi-release-20261211033117.apk",
-  "changelog": "• Fixed storage and OBB read/write issue\n• Improved Android 16/17 compatibility and stability\n• Compact update UI with APK size display & cleaner popup"
+  "apkUrl": "https://github.com/Jagdishvip/ONLINELOADER/releases/download/JOIN/com.godl.abhi-release-20261212010216.apk",
+  "changelog": "• Fixed storage and OBB read/write issue\n• Improved Android 16/17 compatibility and stability\n• Smoother splash screen & compact Settings layout with scrollable notice box\n• Refined floating controls & cleaner updater experience"
 }
